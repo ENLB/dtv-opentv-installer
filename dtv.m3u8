@@ -8456,7 +8456,7 @@ https://live-manifest.production-public.tubi.io/live/a129180a-ba14-48d5-8c62-8bd
 https://live-manifest.production-public.tubi.io/live/b2dea570-a954-4520-a9ba-cf02b0aad3b7/playlist.m3u8
 #EXTINF:-1 tvg-id="603914" tvg-logo="https://canvas-lb.tubitv.com/opts/B9WVuUOC1-Ae-Q==/ae1962c4-e4ca-4d39-a640-0ce16a095932/CHgQeDoFMS4xLjlAAQ==" group-title="English / All Channels",WYFF Very S. Carolina 4
 https://live-manifest.production-public.tubi.io/live/d70850c2-b80b-4e67-8f17-dcdcd74e1f4e/playlist.m3u8
-#EXTINF:-1 tvg-id="22ScopeNews.in" group-title="English / All Channels",22Scope News
+#EXTINF:-1 tvg-id="22ScopeNews.in" group-title="English / All Channels" dtv-unavailable="1",22Scope News
 https://thelegitpro.in/HDlive/22scope/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="24News.in" group-title="English / All Channels",24 News
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
@@ -47844,7 +47844,7 @@ https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/
 https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
 #EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain",Rakuten TV Comedy Movies Austria
 https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain",Rakuten TV Comedy Movies Germany
+#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain" dtv-unavailable="1",Rakuten TV Comedy Movies Germany
 https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8
 #EXTINF:-1 tvg-id="5f1ac947dcd00d0007937c08" tvg-logo="https://images.pluto.tv/channels/5f1ac947dcd00d0007937c08/colorLogoPNG.png" tvg-chno="245" group-title="International / Spain",Pluto TV Cine Drama · Pluto TV · ES
 https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8
