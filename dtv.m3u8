@@ -27459,7 +27459,7 @@ https://canal.mediaserver.com.co/live/cinedios.m3u8
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 #EXTINF:-1 tvg-id="BuenisimaRadioTV.co" group-title="International / Colombia",Buenisima Radio TV
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
-#EXTINF:-1 tvg-id="EmisoraComunitaria1041FM.co" group-title="International / Colombia",Emisora Comunitaria 104.1 FM
+#EXTINF:-1 tvg-id="EmisoraComunitaria1041FM.co" group-title="International / Colombia" dtv-unavailable="1",Emisora Comunitaria 104.1 FM
 https://104florencia.co/wp-admin/admin-ajax.php?action=frp_hls_proxy&url=https://streamyes.alsolnet.com/comunitariafm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HeliconiaRadioTV.co" group-title="International / Colombia",Heliconia Radio TV
 https://eu1.servers10.com:8081/8178/index.m3u8
@@ -33584,7 +33584,7 @@ http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.cz" group-title="International / Czech Republic",Nickelodeon · Free-to-air · CZ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNPrimaNews.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png" tvg-chno="16" group-title="International / Czech Republic",CNN Prima News
+#EXTINF:-1 tvg-id="CNNPrimaNews.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png" tvg-chno="16" group-title="International / Czech Republic" dtv-unavailable="1",CNN Prima News
 https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
 #EXTINF:-1 tvg-id="CNNPrimaNews.cz" group-title="International / Czech Republic",CNN Prima News · Free-to-air · CZ
 http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
