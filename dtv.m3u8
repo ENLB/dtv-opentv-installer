@@ -17761,7 +17761,7 @@ https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8
 https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 #EXTINF:-1 tvg-id="CA1400001PI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400001PI_20261013T224422SQUARE.png" tvg-chno="2315" group-title="English / All Channels",MLB Channel
 https://jmp2.uk/stvp-CA1400001PI
-#EXTINF:-1 tvg-id="MLBStrikeZone.us@SD" tvg-logo="https://i.imgur.com/uMI1ySO.png" group-title="English / All Channels" dtv-unavailable="1",MLB Strike Zone (720p)
+#EXTINF:-1 tvg-id="MLBStrikeZone.us@SD" tvg-logo="https://i.imgur.com/uMI1ySO.png" group-title="English / All Channels",MLB Strike Zone (720p)
 http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&amp;height=200&amp;url=https://static.frequency.com/studio/mlb/channels/847-400x200.png" group-title="English / All Channels",MLB · LG Channels · US
 https://linear-847.frequency.stream/dist/lg-us/847/hls/master/playlist.m3u8
@@ -27489,7 +27489,7 @@ http://190.109.2.92:8000/play/a010/index.m3u8
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co" group-title="International / Colombia",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1 tvg-id="Canal9Cosespu.co" group-title="International / Colombia" dtv-unavailable="1",Canal 9 Cosespu
+#EXTINF:-1 tvg-id="Canal9Cosespu.co" group-title="International / Colombia",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
 #EXTINF:-1 tvg-id="CanalCalimaTV.co" group-title="International / Colombia",Canal Calima TV
 https://movil.ejeserver.com/live/calimatv.m3u8
@@ -28374,7 +28374,7 @@ https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]
 https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68f928c0bd8ad658eb0ddb50&AV_CONTENT_LANGUAGE=es&AV_CONTENT_GENRE=Comedy&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-PG&AV_CLIENT_SECTION=Culver_Digital_Distribution_Inc_831-es-sonyoneseriescomedia&content_channel_name=831-es-sonyoneseriescomedia&content_livestream=1&AV_CONTENT_PROVIDER=Culver_Digital_Distribution_Inc&ads.vidaa_ads_param=1199898630
 #EXTINF:-1 tvg-id="" group-title="International / Other / Unverified",Sony One | Series Thriller (DRM)
 https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=%5bCACHEBUSTER%5d&AV_WIDTH=%5bADS.W%5d&AV_HEIGHT=%5bADS.H%5d&AV_APPNAME=%5bADS.APP_NAME%5d&AV_APPSTOREURL=%5bADS.APP_STORE_URL%5d&AV_APPPKGNAME=%5bADS.APP_BUNDLE%5d&AV_IDFA=%5bADS.IFA%5d&AV_IFA_TYPE=%5bADS.IFA_TYPE%5d&AV_CCPA=%5bADS.US_PRIVACY%5d&AV_GDPR=%5bADS.GDPR%5d&AV_CONSENT=%5bADS.GDPR_CONSENT%5d&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=%5bADS.VIDAA_ADS_CONTENTID%5d&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=%5bADS.VAUTH%5d&AV_DNT=%5bADS.DNT%5d&Content_Id=%5bADS.ADS_CONTENTID%5d&AV_LANGUAGE=%5bADS.DEVICE_LANGUAGE%5d&AV_RTB_DEVICE_TYPE=%5bADS.DEVICE_TYPE%5d&AV_OSVERS=%5bADS.DEVICE_OSV%5d&AVS_SSAIID=68f92907c5fbacb4e409e4ca&AV_CONTENT_LANGUAGE=es&AV_CONTENT_GENRE=Drama&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-14&AV_CLIENT_SECTION=Culver_Digital_Distribution_Inc_833-es-sonyoneseriesthriller&content_channel_name=833-es-sonyoneseriesthriller&content_livestream=1&AV_CONTENT_PROVIDER=Culver_Digital_Distribution_Inc&ads.vidaa_ads_param=1199898630
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="International / Other / Unverified" dtv-unavailable="1",TNT Series Latin America (1080p)
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="International / Other / Unverified",TNT Series Latin America (1080p)
 http://168.196.127.137:6001/play/a095/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="International / Other / Unverified",Action Hollywood Movies · Free-TV · ZZ
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
@@ -29290,7 +29290,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
 https://eu1.servers10.com:8081/8028/index.m3u8
 #EXTINF:-1 tvg-id="MashriqTV.pk@SD" tvg-logo="https://i.imgur.com/8pMiqcp.png" group-title="International / Other / Unverified",Mashriq TV (576p)
 http://103.250.28.74:8000/play/a02s/index.m3u8
-#EXTINF:-1 tvg-id="MayaTV.hn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png" group-title="International / Other / Unverified",Maya TV
+#EXTINF:-1 tvg-id="MayaTV.hn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png" group-title="International / Other / Unverified" dtv-unavailable="1",Maya TV
 https://media.streambrothers.com:19360/8036/8036.m3u8
 #EXTINF:-1 tvg-id="Mh1News.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" group-title="International / Other / Unverified",Mh 1 News (576p)
 https://streams.tangotv.in/MHONENEWS/ORIGIN/index.m3u8
@@ -29558,7 +29558,7 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9guj3ki8lu/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt@SD" tvg-logo="https://i.imgur.com/CFcst4g.png" group-title="International / Other / Unverified",TVMnews+ [Geo-blocked]
 http://80.79.6.221:25461/smash/public/20
-#EXTINF:-1 tvg-id="UNews.lb@SD" group-title="International / Other / Unverified" dtv-unavailable="1",UNews (1080p)
+#EXTINF:-1 tvg-id="UNews.lb@SD" group-title="International / Other / Unverified",UNews (1080p)
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="V6News.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="International / Other / Unverified",V6 News (576p)
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/v6news_nim_https/140622/v6news/playlist.m3u8
@@ -30148,7 +30148,7 @@ http://tvsen5.aynascope.net/atnbangla/index.m3u8
 http://stream.mcquack.net/244/index.m3u8
 #EXTINF:-1 tvg-id="ATVSur.pe@SD" tvg-logo="https://i.imgur.com/LnyVa5H.png" group-title="International / Other / Unverified",ATV Sur (1080p)
 http://190.93.224.42/ATV-SUR/index.m3u8
-#EXTINF:-1 tvg-id="AudazTV.ve@SD" tvg-logo="https://i.imgur.com/QtCgtZq.jpg" group-title="International / Other / Unverified",Audaz TV (432p) [Not 24/7]
+#EXTINF:-1 tvg-id="AudazTV.ve@SD" tvg-logo="https://i.imgur.com/QtCgtZq.jpg" group-title="International / Other / Unverified" dtv-unavailable="1",Audaz TV (432p) [Not 24/7]
 https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
 #EXTINF:-1 tvg-id="Aunar.ar@SD" tvg-logo="https://i.imgur.com/BfaCaZF.png" group-title="International / Other / Unverified" dtv-unavailable="1",Aunar (1080p)
 http://190.128.214.97:64333/play/a057/index.m3u8
@@ -31839,7 +31839,7 @@ http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
 https://panel.host-live.com:19360/20004/20004.m3u8
 #EXTINF:-1 tvg-id="" group-title="International / Other / Unverified" dtv-unavailable="1",Panico TV Espanol
 https://amg27164-amg27164c2-amgplt0085.playout.now3.amagi.tv/playout/amg27164/amg27164c2/amgplt0085/amgplt0085.m3u8?ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9664
-#EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-logo="https://i.imgur.com/xQa2idL.png" group-title="International / Other / Unverified",Pannon TV (648p)
+#EXTINF:-1 tvg-id="PannonTV.rs@SD" tvg-logo="https://i.imgur.com/xQa2idL.png" group-title="International / Other / Unverified" dtv-unavailable="1",Pannon TV (648p)
 https://stream.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="ParasGold.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE/images/LOGO_HD/image.png" group-title="International / Other / Unverified",Paras Gold (576p)
 https://mumt04.tangotv.in/m18aqlK4PARASGOLD/index.m3u8
@@ -39103,7 +39103,7 @@ https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HangulatTV.hu" group-title="International / Hungary",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
-#EXTINF:-1 tvg-id="HegyvidekTV.hu" group-title="International / Hungary",Hegyvidek TV
+#EXTINF:-1 tvg-id="HegyvidekTV.hu" group-title="International / Hungary" dtv-unavailable="1",Hegyvidek TV
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" tvg-chno="73" group-title="International / Hungary",Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
@@ -39847,7 +39847,7 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="JogjaIstimewaTV.id" group-title="International / Indonesia",Jogja Istimewa TV
 http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="JogjaTV.id" group-title="International / Indonesia",Jogja TV
+#EXTINF:-1 tvg-id="JogjaTV.id" group-title="International / Indonesia" dtv-unavailable="1",Jogja TV
 https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-id="JTV.id" group-title="International / Indonesia",JTV Madiun
 http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
@@ -51130,7 +51130,7 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="TBMMTV.tr" group-title="International / Türkiye",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="Tele1.tr" group-title="International / Türkiye",Tele 1
+#EXTINF:-1 tvg-id="Tele1.tr" group-title="International / Türkiye" dtv-unavailable="1",Tele 1
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TempoTV.tr" group-title="International / Türkiye",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
