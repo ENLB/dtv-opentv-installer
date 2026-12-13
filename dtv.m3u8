@@ -15522,7 +15522,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6335ad3170dc93c71ab5ce09/?X-Plex-Token=nHvecJZjCxxH5gYJFtie
 #EXTINF:-1 tvg-id="691d1200c2185a44642f5e7c" tvg-logo="https://images.pluto.tv/channels/691d1200c2185a44642f5e7c/colorLogoPNG_1764783865457.png" tvg-chno="2055" group-title="English / All Channels",El Rey Rebel · Pluto TV US · US
 https://jmp2.uk/plu-691d1200c2185a44642f5e7c.m3u8
-#EXTINF:-1 tvg-id="ElSembradorNuevaEvangelizacionESNE.us" group-title="English / All Channels",El Sembrador Nueva Evangelizacion ESNE
+#EXTINF:-1 tvg-id="ElSembradorNuevaEvangelizacionESNE.us" group-title="English / All Channels" dtv-unavailable="1",El Sembrador Nueva Evangelizacion ESNE
 http://190.61.90.17:40000/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://image.xumo.com/v1/channels/channel/99993039/400x200.png?type=white_cropped" group-title="English / All Channels",El Señor de los Cielos
 https://d1ajqvq0vxzy02.cloudfront.net/10007/99993039/hls/master.m3u8
@@ -28374,7 +28374,7 @@ https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]
 https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=68f928c0bd8ad658eb0ddb50&AV_CONTENT_LANGUAGE=es&AV_CONTENT_GENRE=Comedy&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-PG&AV_CLIENT_SECTION=Culver_Digital_Distribution_Inc_831-es-sonyoneseriescomedia&content_channel_name=831-es-sonyoneseriescomedia&content_livestream=1&AV_CONTENT_PROVIDER=Culver_Digital_Distribution_Inc&ads.vidaa_ads_param=1199898630
 #EXTINF:-1 tvg-id="" group-title="International / Other / Unverified",Sony One | Series Thriller (DRM)
 https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=%5bCACHEBUSTER%5d&AV_WIDTH=%5bADS.W%5d&AV_HEIGHT=%5bADS.H%5d&AV_APPNAME=%5bADS.APP_NAME%5d&AV_APPSTOREURL=%5bADS.APP_STORE_URL%5d&AV_APPPKGNAME=%5bADS.APP_BUNDLE%5d&AV_IDFA=%5bADS.IFA%5d&AV_IFA_TYPE=%5bADS.IFA_TYPE%5d&AV_CCPA=%5bADS.US_PRIVACY%5d&AV_GDPR=%5bADS.GDPR%5d&AV_CONSENT=%5bADS.GDPR_CONSENT%5d&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=%5bADS.VIDAA_ADS_CONTENTID%5d&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=%5bADS.VAUTH%5d&AV_DNT=%5bADS.DNT%5d&Content_Id=%5bADS.ADS_CONTENTID%5d&AV_LANGUAGE=%5bADS.DEVICE_LANGUAGE%5d&AV_RTB_DEVICE_TYPE=%5bADS.DEVICE_TYPE%5d&AV_OSVERS=%5bADS.DEVICE_OSV%5d&AVS_SSAIID=68f92907c5fbacb4e409e4ca&AV_CONTENT_LANGUAGE=es&AV_CONTENT_GENRE=Drama&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-14&AV_CLIENT_SECTION=Culver_Digital_Distribution_Inc_833-es-sonyoneseriesthriller&content_channel_name=833-es-sonyoneseriesthriller&content_livestream=1&AV_CONTENT_PROVIDER=Culver_Digital_Distribution_Inc&ads.vidaa_ads_param=1199898630
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="International / Other / Unverified",TNT Series Latin America (1080p)
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="International / Other / Unverified" dtv-unavailable="1",TNT Series Latin America (1080p)
 http://168.196.127.137:6001/play/a095/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="International / Other / Unverified",Action Hollywood Movies · Free-TV · ZZ
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
@@ -39746,7 +39746,7 @@ https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 https://akativi.siar.us/live/akativi.m3u8
 #EXTINF:-1 tvg-id="AlBahjahTV.id" group-title="International / Indonesia",Al-Bahjah TV
 http://202.150.161.117:8000/play/AlBahjahTV
-#EXTINF:-1 tvg-id="AlImanTV.id" group-title="International / Indonesia" dtv-unavailable="1",Al-Iman TV · Free-to-air · ID
+#EXTINF:-1 tvg-id="AlImanTV.id" group-title="International / Indonesia",Al-Iman TV · Free-to-air · ID
 https://tv.aliman.id/aliman/live.m3u8
 #EXTINF:-1 tvg-id="ANTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png" group-title="International / Other / Unverified",ANTV (Indonesia) (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
@@ -42881,7 +42881,7 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65f0df2a926f
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-62ee74af52f7d73061eec491" tvg-logo="https://provider-static.plex.tv/epg/cms/production/97cac846-984e-4fdc-881a-6d4201d3849f/Euro_hits.png" group-title="International / Mexico",Euro Hits · Plex · MX
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62ee74af52f7d73061eec491/?X-Plex-Token=nHvecJZjCxxH5gYJFtie
-#EXTINF:-1 tvg-id="ExaTV.mx" group-title="International / Mexico",Exa TV
+#EXTINF:-1 tvg-id="ExaTV.mx" group-title="International / Mexico" dtv-unavailable="1",Exa TV
 http://190.61.90.17:40000/play/a0hk/index.m3u8
 #EXTINF:-1 tvg-id="ExpresaTV.mx" group-title="International / Mexico",Expresa TV
 https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
@@ -52108,7 +52108,7 @@ https://dethich.pw/htv4/index.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=151
 #EXTINF:-1 tvg-id="HTV7.vn" group-title="International / Vietnam",HTV7
 https://dethich.pw/htv7/index.m3u8
-#EXTINF:-1 tvg-id="HTV9.vn" group-title="International / Vietnam",HTV9
+#EXTINF:-1 tvg-id="HTV9.vn" group-title="International / Vietnam" dtv-unavailable="1",HTV9
 https://dethich.pw/htv9/index.m3u8
 #EXTINF:-1 tvg-id="HTVCFamily.vn" group-title="International / Vietnam",HTVC Family
 https://dethich.pw/htvcgiadinh/index.m3u8
@@ -52202,19 +52202,19 @@ https://dethich.pw/vtv2/index.m3u8
 https://dethich.pw/vtv3/index.m3u8
 #EXTINF:-1 tvg-id="VTV4.vn" group-title="International / Vietnam",VTV4 HD
 https://dethich.pw/vtv4/index.m3u8
-#EXTINF:-1 tvg-id="VTV5.vn" group-title="International / Vietnam",VTV5 HD
+#EXTINF:-1 tvg-id="VTV5.vn" group-title="International / Vietnam" dtv-unavailable="1",VTV5 HD
 https://dethich.pw/vtv5/index.m3u8
 #EXTINF:-1 tvg-id="VTV5TayNamBo.vn" group-title="International / Vietnam",VTV5 Tay Nam Bo HD
 https://dethich.pw/vtv5tnb/index.m3u8
 #EXTINF:-1 tvg-id="VTV5TayNguyen.vn" group-title="International / Vietnam",VTV5 Tay Nguyen HD
 http://dethich.pw/vtv5tn/index.m3u8
-#EXTINF:-1 tvg-id="VTV6.vn" group-title="International / Vietnam" dtv-unavailable="1",VTV6
+#EXTINF:-1 tvg-id="VTV6.vn" group-title="International / Vietnam",VTV6
 https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1 tvg-id="VTV7.vn" group-title="International / Vietnam",VTV7 HD
 https://dethich.pw/vtv7/index.m3u8
 #EXTINF:-1 tvg-id="VTV8.vn" group-title="International / Vietnam",VTV8 HD
 https://dethich.pw/vtv8/index.m3u8
-#EXTINF:-1 tvg-id="VTV9.vn" group-title="International / Vietnam",VTV9 HD
+#EXTINF:-1 tvg-id="VTV9.vn" group-title="International / Vietnam" dtv-unavailable="1",VTV9 HD
 https://dethich.pw/vtv9/index.m3u8
 #EXTINF:-1 tvg-id="DaNangTV1.vn" group-title="International / Vietnam",Đà Nẵng TV1
 https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
