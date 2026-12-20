@@ -8456,7 +8456,7 @@ https://live-manifest.production-public.tubi.io/live/a129180a-ba14-48d5-8c62-8bd
 https://live-manifest.production-public.tubi.io/live/b2dea570-a954-4520-a9ba-cf02b0aad3b7/playlist.m3u8
 #EXTINF:-1 tvg-id="603914" tvg-logo="https://canvas-lb.tubitv.com/opts/B9WVuUOC1-Ae-Q==/ae1962c4-e4ca-4d39-a640-0ce16a095932/CHgQeDoFMS4xLjlAAQ==" group-title="English / All Channels",WYFF Very S. Carolina 4
 https://live-manifest.production-public.tubi.io/live/d70850c2-b80b-4e67-8f17-dcdcd74e1f4e/playlist.m3u8
-#EXTINF:-1 tvg-id="22ScopeNews.in" group-title="English / All Channels" dtv-unavailable="1",22Scope News
+#EXTINF:-1 tvg-id="22ScopeNews.in" group-title="English / All Channels",22Scope News
 https://thelegitpro.in/HDlive/22scope/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="24News.in" group-title="English / All Channels",24 News
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
@@ -27489,7 +27489,7 @@ http://190.109.2.92:8000/play/a010/index.m3u8
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8TVPlus.co" group-title="International / Colombia",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1 tvg-id="Canal9Cosespu.co" group-title="International / Colombia" dtv-unavailable="1",Canal 9 Cosespu
+#EXTINF:-1 tvg-id="Canal9Cosespu.co" group-title="International / Colombia",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
 #EXTINF:-1 tvg-id="CanalCalimaTV.co" group-title="International / Colombia",Canal Calima TV
 https://movil.ejeserver.com/live/calimatv.m3u8
@@ -32443,7 +32443,7 @@ https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="International / Other / Unverified",Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" group-title="International / Other / Unverified" dtv-unavailable="1",SPC Canal 15 (720p)
+#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" group-title="International / Other / Unverified",SPC Canal 15 (720p)
 https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8
 #EXTINF:-1 tvg-id="SpeedlineTV.bj@SD" tvg-logo="https://i.imgur.com/1lXShsh.png" group-title="International / Other / Unverified",Speedline TV
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
@@ -45725,7 +45725,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m
 https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro" group-title="International / Romania",TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="VoyoSport1.ro" group-title="International / Romania" dtv-unavailable="1",Voyo Sport 1
+#EXTINF:-1 tvg-id="VoyoSport1.ro" group-title="International / Romania",Voyo Sport 1
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8
 #EXTINF:-1 tvg-id="TequilaMusicTV.ro" group-title="International / Romania",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
@@ -46066,7 +46066,7 @@ https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.
 https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSat.ro" group-title="International / Romania",TVSat
 http://89.38.8.130:39443
-#EXTINF:-1 tvg-id="UTV.ro" group-title="International / Romania" dtv-unavailable="1",UTV HD
+#EXTINF:-1 tvg-id="UTV.ro" group-title="International / Romania",UTV HD
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/714.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.ro" group-title="International / Romania",Viasat Explore · Free-to-air · RO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -47844,7 +47844,7 @@ https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/
 https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
 #EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain",Rakuten TV Comedy Movies Austria
 https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain" dtv-unavailable="1",Rakuten TV Comedy Movies Germany
+#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" group-title="International / Spain",Rakuten TV Comedy Movies Germany
 https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8
 #EXTINF:-1 tvg-id="5f1ac947dcd00d0007937c08" tvg-logo="https://images.pluto.tv/channels/5f1ac947dcd00d0007937c08/colorLogoPNG.png" tvg-chno="245" group-title="International / Spain",Pluto TV Cine Drama · Pluto TV · ES
 https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8
